@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "exported_at": "2026-01-01T00:00:00Z",
+  "devices": [{"token_hash": "SYNTHETIC_TOKEN_HASH"}],
+  "raw_sources": [{"content_ref": "UNSELECTED_RAW_SOURCE"}],
+  "knowledge_claims": [
+    {"id":"claim-1","subject":"示例项目","predicate":"使用","object":"Rust and SQLite","status":"confirmed","updated_at":"2026-01-01T00:00:00Z","source_suggestion_id":"suggestion-1"},
+    {"id":"claim-2","subject":"Hidden project","predicate":"uses","object":"UNSELECTED_CONFIRMED_CLAIM","status":"confirmed","updated_at":"2026-01-01T00:00:00Z"},
+    {"id":"claim-3","subject":"Unreviewed item","predicate":"is","object":"UNREVIEWED_CLAIM","status":"proposed","updated_at":"2026-01-01T00:00:00Z"}
+  ],
+  "learning_suggestions": [
+    {"id":"suggestion-1","event_id":"event-1","status":"applied","decided_at":"2026-01-01T00:00:00Z","proposed_text":"UNEXPORTED_PROPOSAL"},
+    {"id":"suggestion-2","event_id":"event-1","status":"pending","decided_at":null}
+  ],
+  "learning_events": [
+    {"id":"event-1","source_kind":"user_correction","source_id":"source-42","correction_text":"UNEXPORTED_CORRECTION","context_json":{"sensitive":"UNEXPORTED_CONTEXT"}}
+  ],
+  "retrieval_aliases": [
+    {"id":"alias-1","alias":"Primary Stack","target":"Rust   and SQLite","status":"active","suggestion_id":"UNEXPORTED_ALIAS_SUGGESTION","created_at":"2026-01-01T00:00:00Z"},
+    {"id":"alias-2","alias":"UNSELECTED_ALIAS","target":"Rust","status":"active"},
+    {"id":"alias-3","alias":"Inactive alias","target":"Rust","status":"inactive"},
+    {"id":"alias-4","alias":"primary  STACK","target":"SQLite","status":"active"}
+  ]
+}

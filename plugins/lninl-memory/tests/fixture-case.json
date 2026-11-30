@@ -1,0 +1,8 @@
+{
+  "case_id": "rust-stack",
+  "claim_id": "claim-1",
+  "claim_updated_at": "2026-01-01T00:00:00Z",
+  "prompt": "What does the example project use?",
+  "must_include": ["Rust", "SQLite"],
+  "must_not_include": ["Node.js"]
+}

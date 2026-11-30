@@ -15,6 +15,14 @@ cross-repository token, server, or database.
 - Python 3.10+; Python code uses only the standard library. Publication CI also
   builds the pinned official Rust package checker. No plugin code is executed.
 
+## Plugin source in this repository
+
+- [LNINL Memory](plugins/lninl-memory/README.md): shared Rust memory logic with
+  a local `i` worker and a browser Wasm package. It searches selected memory
+  with provenance and optional retrieval aliases, reads approval snapshots,
+  drafts corrections, and checks reviewed regression cases without writing
+  back to LNINL. This source entry is not a published catalog listing.
+
 ## Local verification
 
 ```sh
