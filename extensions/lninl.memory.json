@@ -1,0 +1,15 @@
+{
+  "id": "lninl.memory",
+  "name": "LNINL Memory",
+  "version": "0.3.0",
+  "description": "Search selected LNINL memory with provenance and retrieval aliases, inspect recorded decisions, and draft corrections or check reviewed regressions without writing back to LNINL.",
+  "repository": "https://github.com/qinains/i-plugins",
+  "source_revision": "5ba0417e8fa80324984853507136f752c3344624",
+  "license": "MIT",
+  "package": {
+    "url": "https://github.com/qinains/i-plugins/releases/download/lninl-memory-v0.3.0/lninl.memory-0.3.0.hplugin.zip",
+    "sha256": "9eefab1f56cd2c1428d1a42fb70d6cbab49b457e0472bc45c7a8f653be81fbb5",
+    "size": 292985
+  },
+  "permissions": {"workspace": "read", "storage": false}
+}

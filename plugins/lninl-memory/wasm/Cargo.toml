@@ -1,0 +1,20 @@
+[package]
+name = "lninl-memory-wasm"
+version = "0.3.0"
+edition = "2024"
+rust-version = "1.91"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+i-wasm-sdk = { git = "https://github.com/qinains/i.git", rev = "690e81d1222721c8749a3fec7701444fe4535a57" }
+lninl-memory = { path = ".." }
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
+panic = "abort"
